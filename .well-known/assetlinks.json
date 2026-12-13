@@ -1,0 +1,13 @@
+
+{
+  "relation": [
+    "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "ir.yashar18.phasegame",
+    "sha256_cert_fingerprints": [
+      "E0:65:07:05:72:24:03:B0:F0:55:85:87:66:B5:E2:54:03:04:88:A6:B4:D4:1C:38:F4:A8:F9:1B:D7:8E:4D:01"
+    ]
+  }
+}
